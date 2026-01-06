@@ -1,0 +1,17 @@
+# Dune / OCaml build artifacts
+_build/
+*.cmi
+*.cmo
+*.cmx
+*.o
+*.a
+*.exe
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Course / submission artifacts
+.submit
+LATE_TOKEN

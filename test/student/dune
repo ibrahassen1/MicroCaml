@@ -1,0 +1,8 @@
+(tests
+ (names student)
+ (libraries p4 alcotest testUtils))
+
+(env
+ (dev
+  (flags
+   (:standard -w -A))))
